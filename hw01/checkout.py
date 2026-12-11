@@ -18,13 +18,13 @@ while True:
     name = " ".join(parts[:-2])
 
     try:
-        price = float(parts[-2].replace(",", "."))
-        quantity = float(parts[-1].replace(",", "."))
+        price = int(parts[-2].replace(",", "."))
+        quantity = int(parts[-1].replace(",", "."))
     except ValueError:
         print("Ошибка: цена и количество должны быть числами")
         continue
 
-    if not price >= 0:
+    if not price > 0:
         print("Ошибка: цена не может быть отрицательной")
         continue
     if not quantity > 0:
